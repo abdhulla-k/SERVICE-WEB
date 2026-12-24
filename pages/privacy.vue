@@ -145,7 +145,8 @@ const lastUpdated = 'December 24, 2026'
             href="https://firebase.google.com/support/privacy"
             target="_blank"
             rel="noopener"
-            >Firebase (analytics and crash reporting)</a
+            >Firebase Analytics and Firebase Crashlytics (analytics and crash
+            reporting)</a
           >
         </li>
       </ul>
