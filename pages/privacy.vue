@@ -8,7 +8,7 @@ useSeoMeta({
   robots: 'noindex, follow'
 })
 
-const lastUpdated = 'July 30, 2026'
+const lastUpdated = 'December 24, 2026'
 </script>
 
 <template>
@@ -89,8 +89,9 @@ const lastUpdated = 'July 30, 2026'
       <h2>3. Advertising</h2>
       <p>
         Our apps are free to use and are supported by advertising. We work with
-        third-party advertising networks, including Google AdMob, to display
-        ads within our apps. These partners may collect and use device
+        third-party advertising networks, including Google AdMob and, through
+        AdMob mediation, Meta Audience Network, to display ads within our
+        apps. These partners may collect and use device
         identifiers, IP address, and usage information to serve and measure
         ads, which may include ads personalized to your interests where
         permitted.
@@ -129,6 +130,14 @@ const lastUpdated = 'July 30, 2026'
             target="_blank"
             rel="noopener"
             >Google AdMob</a
+          >
+        </li>
+        <li>
+          <a
+            href="https://www.facebook.com/privacy/policy/"
+            target="_blank"
+            rel="noopener"
+            >Meta Audience Network (advertising)</a
           >
         </li>
         <li>
